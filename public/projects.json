@@ -1,10 +1,31 @@
 {
   "username": "24AIML048-Vidhi",
-  "updated_at": "2026-12-07T06:24:09.024628+00:00",
+  "updated_at": "2026-12-08T09:56:01.480562+00:00",
   "total": 14,
   "personal": 11,
   "collaborations": 3,
   "projects": [
+    {
+      "id": 1488155801,
+      "name": "itue301-exam-24aiml048-C",
+      "full_name": "24AIML048-Vidhi/itue301-exam-24aiml048-C",
+      "description": null,
+      "html_url": "https://github.com/24AIML048-Vidhi/itue301-exam-24aiml048-C",
+      "owner": "24AIML048-Vidhi",
+      "owner_url": "https://github.com/24AIML048-Vidhi",
+      "languages": [
+        "CSS",
+        "JavaScript",
+        "HTML"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "issues": 0,
+      "projectType": "personal",
+      "updated_at": "2026-12-08T08:20:41Z",
+      "fork": false
+    },
     {
       "id": 1304108492,
       "name": "24AIML048_my_portfolio",
@@ -185,27 +206,6 @@
       "issues": 0,
       "projectType": "collaboration",
       "updated_at": "2026-09-15T18:01:52Z",
-      "fork": false
-    },
-    {
-      "id": 1344649063,
-      "name": "itue301-exam-24aiml048-C",
-      "full_name": "24AIML048-Vidhi/itue301-exam-24aiml048-C",
-      "description": null,
-      "html_url": "https://github.com/24AIML048-Vidhi/itue301-exam-24aiml048-C",
-      "owner": "24AIML048-Vidhi",
-      "owner_url": "https://github.com/24AIML048-Vidhi",
-      "languages": [
-        "JavaScript",
-        "CSS",
-        "HTML"
-      ],
-      "stars": 0,
-      "forks": 0,
-      "watchers": 0,
-      "issues": 0,
-      "projectType": "personal",
-      "updated_at": "2026-08-24T08:41:53Z",
       "fork": false
     },
     {
