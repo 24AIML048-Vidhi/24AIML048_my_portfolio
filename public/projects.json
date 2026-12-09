@@ -1,6 +1,6 @@
 {
   "username": "24AIML048-Vidhi",
-  "updated_at": "2026-12-08T09:56:01.480562+00:00",
+  "updated_at": "2026-12-09T09:49:27.463650+00:00",
   "total": 14,
   "personal": 11,
   "collaborations": 3,
@@ -14,8 +14,8 @@
       "owner": "24AIML048-Vidhi",
       "owner_url": "https://github.com/24AIML048-Vidhi",
       "languages": [
-        "CSS",
         "JavaScript",
+        "CSS",
         "HTML"
       ],
       "stars": 0,
@@ -23,7 +23,7 @@
       "watchers": 0,
       "issues": 0,
       "projectType": "personal",
-      "updated_at": "2026-12-08T08:20:41Z",
+      "updated_at": "2026-12-08T10:09:05Z",
       "fork": false
     },
     {
